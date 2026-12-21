@@ -1806,6 +1806,20 @@
    "title": "Associate Engineer,  Software - Mobile App Development",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Associate-Engineer---Software---Mobile-App-Development_REQ370392-1"
   },
+  "tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Software-Engineer--Billing-Platform_REQ361398": {
+   "company": "T-Mobile",
+   "ct": "t mobile|software engineer billing platform",
+   "entry": false,
+   "first_seen": 1797875510,
+   "intern": false,
+   "last_seen": 1797875510,
+   "loc": "4 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1797875512.2174234,
+   "source": "workday:T-Mobile",
+   "title": "Software Engineer- Billing Platform",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Software-Engineer--Billing-Platform_REQ361398"
+  },
   "tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Systems-Reliability-Engineer_REQ366253-2": {
    "company": "T-Mobile",
    "ct": "t mobile|systems reliability engineer",
@@ -2367,7 +2381,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1797874939,
+ "saved_at": 1797875633,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
