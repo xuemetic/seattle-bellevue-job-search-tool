@@ -4715,6 +4715,48 @@
    "title": "Software Dev Engineer, Key Management Service",
    "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service"
   },
+  "amazon.jobs/job/10635474": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer key management service",
+   "entry": false,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797897600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Dev Engineer, Key Management Service",
+   "url": "https://www.amazon.jobs/en/jobs/10635474/software-dev-engineer-key-management-service"
+  },
+  "amazon.jobs/job/10635481": {
+   "company": "Amazon",
+   "ct": "amazon|systems development engineer aws generative ai ml servers",
+   "entry": false,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, Washington, USA; US, WA, Seattle",
+   "new": true,
+   "posted": 1797897600.0,
+   "source": "amazon:seattle-area",
+   "title": "Systems Development Engineer, AWS Generative AI & ML Servers",
+   "url": "https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers"
+  },
+  "amazon.jobs/job/10636036": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer aws data services early career",
+   "entry": true,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797901051.6426609,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=zapply"
+  },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
    "ct": "amazon|antenna & rf front-end engineer, amazon leo",
@@ -11942,6 +11984,20 @@
    "title": "New Grad: Developer Technology Engineer, AI (Master's)",
    "url": "https://go.vansh.nyc/26Z"
   },
+  "go.vansh.nyc/27F": {
+   "company": "Amazon",
+   "ct": "amazon|new grad software development engineer aws data services",
+   "entry": true,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797977742,
+   "source": "simplify:vanshb03-2027",
+   "title": "New Grad 2027: Software Development Engineer, AWS Data Services",
+   "url": "https://go.vansh.nyc/27F"
+  },
   "go.vansh.nyc/36": {
    "company": "Stoke Space",
    "ct": "stoke space|software engineer intern",
@@ -17470,6 +17526,20 @@
    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"
   },
+  "greenhouse.io/job/8506653": {
+   "company": "Stripe",
+   "ct": "stripe|forward deployed ai accelerator fda",
+   "entry": false,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, San Francisco, Remote",
+   "new": true,
+   "posted": 1797979583.0,
+   "source": "greenhouse:Stripe",
+   "title": "Forward-Deployed AI Accelerator (FDA)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8506653"
+  },
   "greenhouse.io/job/8565090002": {
    "company": "SpaceX",
    "ct": "spacex|hardware test engineer starlink",
@@ -19268,6 +19338,34 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Site Operations Engineer I",
    "url": "https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8994"
+  },
+  "hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191632": {
+   "company": "Goldman Sachs",
+   "ct": "goldman sachs|engineering cloud refstack software engineer associate seattle",
+   "entry": true,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797893851.4572713,
+   "source": "markdown:speedyapply-2027",
+   "title": "Engineering - Cloud Refstack - Software Engineer - Associate - Seattle",
+   "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191632"
+  },
+  "hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191633": {
+   "company": "Goldman Sachs",
+   "ct": "goldman sachs|engineering cloud solutions cloud migration engineer software engineer associate seattle",
+   "entry": true,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1797893851.457326,
+   "source": "markdown:speedyapply-2027",
+   "title": "Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle",
+   "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191633"
   },
   "highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856": {
    "company": "Highmark Health",
@@ -21310,7 +21408,7 @@
    "ct": "axon|unity developer internal tools",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1796092217.6262708,
+   "last_seen": 1797980251.1640072,
    "loc": "Seattle, Washington, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -21869,7 +21967,7 @@
    "entry": false,
    "first_seen": 1796157016,
    "intern": true,
-   "last_seen": 1796157016,
+   "last_seen": 1797980251.1640072,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1796083200.0,
@@ -24139,6 +24237,20 @@
    "title": " Analytics Quality, Tools & Automation Engineer ",
    "url": "https://jobs.apple.com/en-us/details/200701054/analytics-quality-tools-automation-engineer"
   },
+  "jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer": {
+   "company": "Apple",
+   "ct": "apple|compute runtime software engineer",
+   "entry": false,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Seattle",
+   "new": true,
+   "posted": 1797897600.0,
+   "source": "apple:seattle",
+   "title": "Compute Runtime Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer"
+  },
   "jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da": {
    "company": "Braintrust",
    "ct": "braintrust|software engineer managed agents",
@@ -24366,6 +24478,20 @@
    "source": "ashby:Lambda",
    "title": "Software Engineer \u2013 Identity & Access Management",
    "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a"
+  },
+  "jobs.ashbyhq.com/Lambda/e6443c6f-3b70-4e11-8784-0b7f636a7407": {
+   "company": "Lambda",
+   "ct": "lambda|product content producer ai cloud",
+   "entry": false,
+   "first_seen": 1797980251,
+   "intern": false,
+   "last_seen": 1797980251,
+   "loc": "Bellevue Office",
+   "new": true,
+   "posted": 1797966191.135,
+   "source": "ashby:Lambda",
+   "title": "Product Content Producer - AI Cloud",
+   "url": "https://jobs.ashbyhq.com/Lambda/e6443c6f-3b70-4e11-8784-0b7f636a7407"
   },
   "jobs.ashbyhq.com/Perplexity/2c5fdd71-472a-4c62-bc53-deafb66e7941": {
    "company": "Perplexity",
@@ -39932,8 +40058,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 5038,
- "saved_at": 1797962652,
+ "run_n": 5039,
+ "saved_at": 1797980290,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -40324,7 +40450,8 @@
   },
   "eightfold:Starbucks": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1797980251.1640072,
    "sig": "d7d6a03960da"
   },
   "google:early-career": {
@@ -40734,7 +40861,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 532,
+   "fail": 533,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },

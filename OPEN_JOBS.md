@@ -1,12 +1,16 @@
 # Open matching jobs
 
-_1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1080 full-time roles and 595 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Amazon | New Grad 2027: Software Development Engineer, AWS Data Services | Seattle, WA | 2026-12-22 | 2026-12-22 | [apply](https://go.vansh.nyc/27F) |
 | 🎓 | Centific | AI Research & Development Trainee | Redmond, Washington |  | 2026-12-22 | [apply](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1?utm_source=zapply) |
+| 🎓 | Amazon | Software Development Engineer, AWS Data Services, Early Career - 2027 (US) | Seattle, WA | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us?utm_source=zapply) |
+| 🎓 | Goldman Sachs | Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle | Seattle, WA | 2026-12-21 | 2026-12-22 | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191633) |
+| 🎓 | Goldman Sachs | Engineering - Cloud Refstack - Software Engineer - Associate - Seattle | Seattle, WA | 2026-12-21 | 2026-12-22 | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191632) |
 | 🎓 | Atlassian | Software Engineer, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-21 | 2026-12-22 | [apply](https://jobright.ai/jobs/info/6aa8771a82e82a31997c6138?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Atlassian | Data Scientist, 2027 Graduate U.S. | Seattle, WA, United States | 2026-12-21 | 2026-12-22 | [apply](https://jobright.ai/jobs/info/6abd3b9c064da25272dfc29a?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 🎓 | ByteDance | Frontend Software Engineer (Multiple Positions) | Seattle, WA, United States | 2026-12-20 | 2026-12-20 | [apply](https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -103,7 +107,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false) |
-| 🎓 | Palantir Technologies | Software Engineer, New Grad - Production Infrastructure | Seattle, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Quality Assurance Engineer, Summer US 2027 | Seattle, Washington, USA; US, WA, Seattle | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618475/quality-assurance-engineer-summer-us-2027) |
 | 🎓 | TikTok | Self-Built Engineer Graduate (CDN Platform) - 2027 Start | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670364202242427189) |
 | 🎓 | TikTok | Self-Built Engineer Graduate (CDN Platform) - 2027 Start | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7673612865722599733) |
@@ -132,6 +135,7 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | New Grad 2027: Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://go.vansh.nyc/1Iv) |
 | 🎓 | Serko | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
 | 🎓 | Nordstrom | Identity Security Engineer 1 - HYBRID | Seattle, WA | 2026-11-24 | 2026-12-02 | [apply](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-1---HYBRID_R-900375) |
+| 🎓 | Axon | Unity Developer - Internal Tools | Seattle, Washington, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6af34f4380020ca3a89745ae?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Stoke Space | Software Integration Engineer - HIL | Kent, Washington, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6a52426fd007ee02d95f6cd9?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Serko Ltd | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd) |
 | 🎓 | Apple | New Grad 2027: Engineer Evolve Services Rotation Program | Seattle, WA | 2026-11-23 | 2026-11-30 | [apply](https://go.vansh.nyc/1Kc) |
@@ -156,7 +160,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Research Scientist - Special Projects | Seattle, WA | 2026-11-19 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10610226/apply) |
 | 🎓 | Twitch | Software Engineer I - Commerce | Seattle, WA | 2026-11-19 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/twitch/jobs/8949388002) |
 | 🎓 | Amazon | Software Engineer I - Commerce | Seattle, WA | 2026-11-19 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10607758/apply) |
-| 🎓 | Amazon | Amazon Dedicated Cloud Engineer - Region Reliability Engineering | Bellevue, WA | 2026-11-19 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608155/apply) |
 | 🎓 | Chewy | Software Engineer I | Bellevue, WA | 2026-11-19 | 2026-11-30 | [apply](https://chewy.wd5.myworkdayjobs.com/external/job/Bellevue-WA/Software-Engineer-I_R30985-1) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563969 | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10608026/apply) |
 | 🎓 | Walmart | Software Engineer 3 | Seattle, WA | 2026-11-18 | 2026-11-30 | [apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-VIZIO-SERVICES-DENVER-CO-DENVER-Home-Office/XMLNAME--USA--Software-Engineer-III_R-2674054-1) |
@@ -166,7 +169,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563957 | Seattle, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603765/apply) |
 | 🎓 | Amazon | Software Dev Engineer II - AMZ10563972 | Seattle, WA | 2026-11-13 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10603740/apply) |
 | 🎓 | DMC Engineering | Entry Level Software Engineer | Seattle, WA | 2026-11-12 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5397642008) |
-| 🎓 | Amazon | Data Engineer I | Bellevue, WA | 2026-11-12 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10610327/apply) |
 | 🎓 | The Boeing Company | Software Engineer (Associate or Experienced) | Kent, WA | 2026-11-12 | 2026-11-30 | [apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_subsidiary/job/USA---Kent-WA/Software-Engineer--Associate-or-Experienced-_JR2026526264-1?utm_source=aprameyak) |
 | 🎓 | Avante | Product Engineer - Agent Experience | Seattle, WA | 2026-11-11 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/avante/jobs/4502314009) |
 | 🎓 | Amazon | Software Development Engineer Early Career - Amazon Dedicated Cloud | Seattle, WA | 2026-11-11 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc) |
@@ -290,7 +292,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | TikTok | Machine Learning Engineer Graduate - Conversational AI | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7670685495206857013) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, Conversational AI | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://go.vansh.nyc/HY) |
 | 🎓 | Anduril | 2027 Early Career Systems Engineer | Seattle, Washington, United States | 2026-10-09 | 2026-11-30 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007) |
-| 🎓 | Amazon | Data Engineer - Robotics Delivery and Packaging Innovation | Bellevue, WA | 2026-10-09 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10579596/apply) |
 | 🎓 | Aurelian | Software Engineer New Grad | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application?embed=true) |
 | 🎓 | Aurelian | Software Engineer | Seattle, WA | 2026-10-09 | 2026-11-30 | [apply](https://go.vansh.nyc/HX) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA | 2026-10-08 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7694346612567214389) |
@@ -368,7 +369,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Snowflake | Prinicpal Software Engineer - Transfo... | Bellevue, WA | 2026-08-29 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/snowflake/dd0b29a3-6bc8-4d6c-8fa6-79da445c70bd?utm_source=aprameyak) |
 | 🎓 | ByteDance | Research Engineer Graduate (AI Infra ... | Seattle, WA | 2026-08-29 | 2026-11-30 | [apply](https://joinbytedance.com/search/7667304540048787765) |
 | 🎓 | AMD | Cloud & Customer Solutions Engineer -... | Bellevue, WA | 2026-08-29 | 2026-11-30 | [apply](https://careers-amd.icims.com/jobs/91074/login?utm_source=aprameyak) |
-| 🎓 | Amazon | Research Scientist - CloudTune | Seattle, WA | 2026-08-28 | 2026-11-30 | [apply](https://www.amazon.jobs/jobs/10536326/apply) |
 | 🎓 | TikTok | Machine Learning Engineer Graduate - E-Commerce Recommendation Video | Seattle, WA | 2026-08-27 | 2026-11-30 | [apply](https://lifeattiktok.com/search/7678145401619237173) |
 | 🎓 | TikTok | New Grad 2027: Machine Learning Engineer, E-Commerce Recommendation Video | Seattle, WA | 2026-08-27 | 2026-12-02 | [apply](https://go.vansh.nyc/Pu) |
 | 🎓 | Amazon | Software Development Engineer - Amazon Leo | Redmond, WA | 2026-08-25 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026) |
@@ -466,17 +466,21 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | Stripe | Forward-Deployed AI Accelerator (FDA) | Seattle, San Francisco, Remote | 2026-12-22 | 2026-12-22 | [apply](https://stripe.com/jobs/search?gh_jid=8506653) |
+|  | Lambda | Product Content Producer - AI Cloud | Bellevue Office | 2026-12-22 | 2026-12-22 | [apply](https://jobs.ashbyhq.com/Lambda/e6443c6f-3b70-4e11-8784-0b7f636a7407) |
 |  | TikTok | Applied Scientist - Privacy Innovation Lab | Seattle, Washington |  | 2026-12-22 | [apply](https://lifeattiktok.com/search/7704852116641188149) |
 |  | Braintrust | Software Engineer, Client Infrastructure | Seattle | 2026-12-22 | 2026-12-22 | [apply](https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8) |
 |  | Braintrust | Software Engineer, Managed Agents | Seattle | 2026-12-22 | 2026-12-22 | [apply](https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da) |
 |  | Amazon | Software Dev Engineer, Key Management Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service) |
+|  | Amazon | Software Dev Engineer, Key Management Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10635474/software-dev-engineer-key-management-service) |
+|  | Amazon | Systems Development Engineer, AWS Generative AI & ML Servers | Seattle, Washington, USA; US, WA, Seattle | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers) |
+|  | Apple | Compute Runtime Software Engineer | Seattle | 2026-12-22 | 2026-12-22 | [apply](https://jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer) |
 |  | T-Mobile | Software Engineer- Billing Platform | 4 Locations incl. Seattle-area WA | 2026-12-21 | 2026-12-21 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Software-Engineer--Billing-Platform_REQ361398) |
 |  | SpaceX | Security Engineer (Identity and Access Management) | Redmond, WA | 2026-12-21 | 2026-12-21 | [apply](https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002) |
-|  | Amazon | Software Development Engineer - Amazon MSK, Managed Streaming for Kafka | Seattle, Washington, USA; US, WA, Seattle | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka) |
-|  | Amazon | Software Development Engineer, Ads AI Core Infra | Seattle, Washington, USA; US, WA, Seattle | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra) |
-|  | Amazon | Software Development Engineer, Glacier | Seattle, Washington, USA; US, WA, Seattle | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier) |
 |  | Amazon | Front-End Engineer | Seattle, Washington, USA; US, WA, Seattle | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10634457/front-end-engineer) |
 |  | Amazon | Front End Engineer, Amazon Leo - Deployment & Release Engineering | Redmond, Washington, USA; US, WA, Redmond | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10634823/front-end-engineer-amazon-leo-deployment-release-engineering) |
+|  | Amazon | Software Development Engineer - Amazon MSK, Managed Streaming for Kafka | Seattle, Washington, USA; US, WA, Seattle | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka) |
+|  | Amazon | Software Development Engineer, Ads AI Core Infra | Seattle, Washington, USA; US, WA, Seattle | 2026-12-21 | 2026-12-21 | [apply](https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra) |
 |  | Amazon | Software Development Engineer, AmazonAPI Infrastructure  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-19 | 2026-12-19 | [apply](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) |
 |  | Amazon | Software Development Engineer, AmazonAPI Infrastructure  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-19 | 2026-12-19 | [apply](https://www.amazon.jobs/en/jobs/10633910/software-development-engineer-amazonapi-infrastructure) |
 |  | Salesforce | Network Engineer (Multiple Levels) | Washington - Bellevue | 2026-12-18 | 2026-12-18 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Network-Engineer--Multiple-Levels-_JR372299) |
@@ -499,7 +503,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 |  | Amazon | Software Development Engineer, Agentic AI, Velocity Labs | Seattle, Washington, USA; US, WA, Seattle | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs) |
 |  | Amazon | Software Development Engineer, Amazon Quick Suite | Bellevue, Washington, USA; US, WA, Bellevue | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632520/software-development-engineer-amazon-quick-suite) |
 |  | Amazon | Embedded Software Engineer, Leo Autopilot | Redmond, Washington, USA; US, WA, Redmond | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632106/embedded-software-engineer-leo-autopilot) |
-|  | Amazon | Software Development Engineer, Alexa Personal Agents | Seattle, Washington, USA; US, WA, Seattle | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents) |
 |  | Apple |  Analytics Quality, Tools & Automation Engineer  | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200701054/analytics-quality-tools-automation-engineer) |
 |  | Apple | AI Security Engineer - Red Team | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200690603/ai-security-engineer-red-team) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
@@ -603,8 +606,8 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Security Engineer, Infrastructure (Starlink)  | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002) |
 |  | SpaceX | Software Security Engineer, Identity and Access (Starlink)  | Redmond, WA | 2026-12-02 | 2026-12-02 | [apply](https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002) |
 |  | Echodyne | Military Standards Qualification Test Engineer (Contractor) | Kirkland, WA | 2026-12-02 | 2026-12-02 | [apply](https://job-boards.greenhouse.io/echodynecorp/jobs/4665117006) |
-|  | Apple | iOS Software Engineer - Video Applications | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) |
 |  | Apple | ML Engineer - Creator Studio | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697458/ml-engineer-creator-studio) |
+|  | Apple | iOS Software Engineer - Video Applications | Seattle | 2026-12-02 | 2026-12-02 | [apply](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) |
 |  | SpaceX | Vehicle Engineer, Aviation (Starlink) | Woodinville, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8967528002?gh_jid=8967528002) |
 |  | SpaceX | Flight Software Engineer (Starlink Mobile)  | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002) |
 |  | Plaid | Integrations Operations Engineer | Seattle Office | 2026-12-01 | 2026-12-01 | [apply](https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07) |
@@ -650,19 +653,19 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Research Scientist (Generative AI) - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7374299956541196570) |
 |  | TikTok | Research Scientist - TikTok E-Commerce Recommendation Foundation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7642078230849194293) |
 |  | TikTok | TikTok Shop - Data Scientist -  User Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7475518289738156306) |
-|  | TikTok | Software Engineer - AI Governance - TikTok Privacy and Security | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695058405471602997) |
 |  | TikTok | TikTok Shop - Forward Deployed Engineer, Apps and API | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7686030152061405445) |
+|  | TikTok | Software Engineer - AI Governance - TikTok Privacy and Security | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7695058405471602997) |
 |  | TikTok | Software Engineer - E-commerce Recommendation Infrastructure - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7255824380130609445) |
 |  | TikTok | Software Engineer – Global E-Commerce Search Infrastructure (TikTok Shop) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7576817735755516213) |
 |  | TikTok | Network Engineer, Global BackBone | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605339679789844789) |
 |  | TikTok | Machine Learning Engineer (Content Ecology & Creator) -E-commerce Governance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7595416370108533045) |
-|  | TikTok | Machine Learning Engineer, E-commerce Feed Recommendation  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7276262058998368572) |
 |  | TikTok | Machine Learning Engineer - E-commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7112323775379343623) |
 |  | TikTok | Mobility Operation Specialist (AI & Automation) - HR Operation - Seattle | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7649834146469038341) |
 |  | TikTok | Machine Learning Engineer - Search Recommendation, E-commerce Search Growth | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7278068779270408508) |
-|  | TikTok | LLM AIOps Development Engineer - Data Center Networking | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605333525314685237) |
-|  | TikTok | Machine Learning Engineer - E-commerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7356377079648487731) |
 |  | TikTok | Software Engineer, Recommendation Infrastructure (Seattle) | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7329694180132489482) |
+|  | TikTok | LLM AIOps Development Engineer - Data Center Networking | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7605333525314685237) |
+|  | TikTok | Machine Learning Engineer, E-commerce Feed Recommendation  | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7276262058998368572) |
+|  | TikTok | Machine Learning Engineer - E-commerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7356377079648487731) |
 |  | TikTok | Applied Scientist- TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7417952726062139698) |
 |  | TikTok | Research Scientist, TikTok E-Commerce Recommendation | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7145349048839457031) |
 |  | TikTok | Machine Learning Engineer - Global E-commerce Recommendation/Search | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7551574702218627335) |
@@ -670,8 +673,8 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Site Reliability Engineer - Compute Platform | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7494051296631752978) |
 |  | TikTok | Machine Learning Engineer, Ecommerce Risk Control | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7176798113583024444) |
 |  | TikTok | TikTok Shop - Data Scientist - Measurement（Governance & Experience） | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7629038970903644469) |
-|  | TikTok | TikTok Shop - Customer Solutions Engineer, Apps and API | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7540175526969166087) |
 |  | TikTok | Data Engineer, E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7184879550440950076) |
+|  | TikTok | TikTok Shop - Customer Solutions Engineer, Apps and API | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7540175526969166087) |
 |  | TikTok | TikTok Shop - Strategy & Data Analyst, E-Commerce | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7619081961436924213) |
 |  | TikTok | Applied Scientist, Search, E-Commerce Alliance | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7257707071751620924) |
 |  | TikTok | Machine Learning Engineer, Search - Local Services Team | Seattle, Washington |  | 2026-11-30 | [apply](https://lifeattiktok.com/search/7525740914134272264) |
@@ -803,9 +806,6 @@ _1079 full-time roles and 597 internships. 🎓 = looks entry-level / new-grad. 
 |  | Superhuman | Product Security Engineer | Hub - Seattle | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/02c04fe5-783c-4011-b730-96d53db6f863) |
 |  | Crusoe | People Research Scientist | Bellevue, WA - US | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba) |
 |  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
-|  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
-|  | Writer | Infrastructure engineer | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/770c58f3-7391-41cd-b992-be5a7311b1b2) |
-|  | Writer | Security engineer, detection and response | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b) |
 
 ## Internships
 
@@ -846,8 +846,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://uscareers-docusign.icims.com/jobs/30499/job) |
 | 🏫 | Carnival Corporation | Casino Marketing Analytics & AI Automation Intern | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
 | 🏫 | Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | 2026-12-15 | 2026-12-15 | [apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
-| 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) |
-| 🏫 | T-Mobile | Summer 2027 AI Engineering Internship | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, WA | 2026-12-14 | 2026-12-15 | [apply](https://uscareers-docusign.icims.com/jobs/30499/software-engineer-intern/job) |
 | 🏫 | Costco | Costco Digital Services Intern - Payment Services | Issaquah, WA | 2026-12-14 | 2026-12-14 | [apply](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) |
 | 🏫 | Snap | Software Engineer Intern - Summer 2027 | Bellevue, WA | 2026-12-14 | 2026-12-15 | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
@@ -875,17 +873,17 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Salesforce | DevOps Engineer Intern, Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://go.vansh.nyc/1X0) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-11 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | 🏫 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
-| 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1?utm_source=aprameyak) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | 🏫 | Crane Aerospace & Electronics | Systems Engineering Intern | Lynnwood, WA | 2026-12-09 | 2026-12-10 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Crane Co. | Test Engineer Intern | Lynnwood, WA | 2026-12-09 | 2026-12-19 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024?utm_source=aprameyak) |
 | 🏫 | Paccar | Product & Market Intelligence Intern | Renton, WA | 2026-12-08 | 2026-12-17 | [apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | 🏫 | T-Mobile | Software Engineering Intern, AI & Data Intelligence | Bellevue, WA | 2026-12-08 | 2026-12-09 | [apply](https://go.vansh.nyc/1Vu) |
-| 🏫 | Smartsheet Job Ads | Software Engineering Internship, Knowledge Graph Team | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | 🏫 | Amazon | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | Seattle, Washington, USA; US, WA, Seattle | 2026-12-08 | 2026-12-08 | [apply](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) |
 | 🏫 | Internships at Echodyne | Summer Intern - Software Test Engineering  | Kirkland, WA | 2026-12-08 | 2026-12-12 | [apply](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006) |
 | 🏫 | T-Mobile | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364?utm_source=aprameyak) |
+| 🏫 | Smartsheet Job Ads | Software Engineering Internship, Knowledge Graph Team | Bellevue, WA | 2026-12-08 | 2026-12-08 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
 | 🏫 | Bristol Myers Squibb | Summer Intern - AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle, WA | 2026-12-07 | 2026-12-08 | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement | Seattle, WA | 2026-12-07 | 2026-12-07 | [apply](https://go.vansh.nyc/1U7) |
 | 🏫 | Pinterest | Software Engineer Intern, AI Enablement (USA) | Seattle, WA, US | 2026-12-07 | 2026-12-07 | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
@@ -909,7 +907,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Crane Company | Software Engineering Intern | Lynnwood, WA | 2026-12-04 | 2026-12-22 | [apply](https://trueinterview.io/jobs/crane-company-software-engineering-intern-35083ed990e2) |
 | 🏫 | TerraPower | Project Engineering Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535490009) |
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
-| 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SY) |
 | 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | 🏫 | Omnidya | Data Engineer Intern | Seattle metropolitan area, WA | 2026-12-04 | 2026-12-22 | [apply](https://trueinterview.io/jobs/omnidya-data-engineer-intern-b7a891556db9) |
 | 🏫 | Crane Co. | Software Engineering Intern | Lynnwood, WA | 2026-12-04 | 2026-12-05 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) |
@@ -943,6 +940,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | UX Engineer Intern | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1Nr) |
 | 🏫 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://go.vansh.nyc/1No) |
 | 🏫 | Crane Co. | Data Analytics Intern - IT programs | Lynnwood, WA | 2026-12-01 | 2026-12-01 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Intern-Data-Analytics---IT-programs_JR102977) |
+| 🏫 | Microsoft | UX Engineer: Intern Opportunities for University Students | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6b0f0ab9b92357529f92037e?utm_campaign=1079&utm_source=git) |
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
