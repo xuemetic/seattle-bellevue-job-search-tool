@@ -1,50 +1,50 @@
 # Job-type trends
 
-_Updated 2026-12-23 17:16 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-23 21:59 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 87 roles (previous 7 days: 153)
+## Last 7 days: 83 roles (previous 7 days: 156)
 
-Plus **27 internships** (previous 7 days: 70), listed separately in OPEN_JOBS.md.
+Plus **26 internships** (previous 7 days: 71), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | ML / AI / applied science | 27 | 31% | 23 | +4 |
-| 2 | General SWE / SDE | 26 | 30% | 78 | -52 |
-| 3 | Infra / cloud / DevOps / SRE | 12 | 14% | 19 | -7 |
-| 4 | Data engineering / analytics | 6 | 7% | 9 | -3 |
-| 5 | Security | 6 | 7% | 5 | +1 |
-| 6 | Other | 5 | 6% | 2 | +3 |
-| 7 | Frontend / mobile / XR | 2 | 2% | 2 | +0 |
-| 8 | Embedded / firmware / hardware | 1 | 1% | 6 | -5 |
-| 9 | QA / test automation | 1 | 1% | 7 | -6 |
-| 10 | Solutions / support / sales eng | 1 | 1% | 2 | -1 |
+| 1 | General SWE / SDE | 29 | 35% | 75 | -46 |
+| 2 | ML / AI / applied science | 27 | 33% | 22 | +5 |
+| 3 | Infra / cloud / DevOps / SRE | 12 | 14% | 18 | -6 |
+| 4 | Data engineering / analytics | 5 | 6% | 10 | -5 |
+| 5 | Security | 5 | 6% | 8 | -3 |
+| 6 | Frontend / mobile / XR | 2 | 2% | 2 | +0 |
+| 7 | Embedded / firmware / hardware | 1 | 1% | 6 | -5 |
+| 8 | QA / test automation | 1 | 1% | 7 | -6 |
+| 9 | Solutions / support / sales eng | 1 | 1% | 2 | -1 |
+| - | Other | 0 | 0% | 6 | -6 |
 
 ## Last 4 weeks (newest first)
 
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
-| Data engineering / analytics | 6 | 9 | 3 | 6 |
-| ML / AI / applied science | 27 | 23 | 29 | 15 |
-| Security | 6 | 5 | 10 | 4 |
+| Data engineering / analytics | 5 | 10 | 3 | 6 |
+| ML / AI / applied science | 27 | 22 | 30 | 16 |
+| Security | 5 | 8 | 9 | 6 |
 | QA / test automation | 1 | 7 | 3 | 4 |
-| Embedded / firmware / hardware | 1 | 6 | 12 | 5 |
-| Infra / cloud / DevOps / SRE | 12 | 19 | 33 | 19 |
+| Embedded / firmware / hardware | 1 | 6 | 11 | 6 |
+| Infra / cloud / DevOps / SRE | 12 | 18 | 35 | 19 |
 | Frontend / mobile / XR | 2 | 2 | 5 | 7 |
-| Solutions / support / sales eng | 1 | 2 | 5 | 1 |
-| General SWE / SDE | 26 | 78 | 85 | 51 |
-| Other | 5 | 2 | 3 | 3 |
-| **Total full-time** | 87 | 153 | 188 | 115 |
-| Internships | 27 | 70 | 101 | 33 |
+| Solutions / support / sales eng | 1 | 2 | 4 | 2 |
+| General SWE / SDE | 29 | 75 | 84 | 55 |
+| Other | 0 | 6 | 4 | 3 |
+| **Total full-time** | 83 | 156 | 188 | 124 |
+| Internships | 26 | 71 | 101 | 33 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 25
-- University of Washington: 6
+- Amazon: 26
+- Apple: 4
 - NVIDIA: 4
-- Apple: 3
 - Lambda: 3
 - Nintendo of America: 3
 - Amazon Web Services (AWS): 2
 - Atlassian: 2
 - Braintrust: 2
-- Flexport: 2
+- City of Seattle: 2
+- Goldman Sachs: 2
