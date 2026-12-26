@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1020 full-time roles and 582 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1020 full-time roles and 583 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -838,6 +838,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://go.vansh.nyc/22Y) |
 | 🏫 | TerraPower | AI Developer Intern | Bellevue, WA | 2026-12-16 | 2026-12-16 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
 | 🏫 | Microsoft | Research Intern - Efficient AI | Redmond, WA | 2026-12-16 | 2026-12-16 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557139312) |
+| 🏫 | Meta | Research Science Intern - Optimization and ML | Redmond, WA | 2026-12-16 | 2026-12-26 | [apply](https://trueinterview.io/jobs/meta-research-science-intern-optimization-and-ml-7ae202162b71) |
 | 🏫 | CoBot | AI Research Engineer Intern | Seattle | 2026-12-16 | 2026-12-22 | [apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27?utm_source=zapply) |
 | 🏫 | Collaborative Robotics | AI Research Engineer Intern | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
 | 🏫 | Amazon | 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD) | Seattle, Washington, USA; US, WA, Seattle | 2026-12-16 | 2026-12-16 | [apply](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) |
@@ -907,6 +908,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-04 | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
 | 🏫 | McKinstry | AI Intern | Seattle, WA | 2026-12-04 | 2026-12-05 | [apply](https://go.vansh.nyc/1SM) |
 | 🏫 | Crane Company | Software Engineering Intern | Lynnwood, WA | 2026-12-04 | 2026-12-22 | [apply](https://trueinterview.io/jobs/crane-company-software-engineering-intern-35083ed990e2) |
+| 🏫 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | 2026-12-04 | 2026-12-26 | [apply](https://trueinterview.io/jobs/terrapower-ai-developer-intern-hr-technology-and-workforce-7c6df956fc47) |
 | 🏫 | TerraPower | Project Engineering Intern | Bellevue, WA | 2026-12-04 | 2026-12-05 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535490009) |
 | 🏫 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
 | 🏫 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | 2026-12-04 | 2026-12-04 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
@@ -924,7 +926,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Starfish Space | Satellite Systems Engineering Intern | Tukwila, Washington | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d) |
 | 🏫 | Constellation Space (YC26) | Machine Learning Intern (Winter/Spring) | Seattle, WA | 2026-12-03 | 2026-12-22 | [apply](https://trueinterview.io/jobs/constellation-space-yc26-machine-learning-intern-winter-spring-e276713e534b) |
 | 🏫 | Skyband Systems | Summer 2027 Internship: Software Engineering  | Kirkland, WA | 2026-12-03 | 2026-12-03 | [apply](https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06/application?utm_source=aprameyak) |
-| 🏫 | ByteDance | AI Infrastructure Engineer Intern (Compute Efficiency & Scheduling) - 2027 Summer | Seattle, WA, United States | 2026-12-03 | 2026-12-03 | [apply](https://jobright.ai/jobs/info/6b112b54277b2b5c22f4b07a?utm_campaign=1079&utm_source=git) |
 | 🏫 | Pacific Defense | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA | 2026-12-03 | 2026-12-04 | [apply](https://jobs.workable.com/view/wLuzrh1KyPJ2DTPhcbeb8Y/software-engineering-intern--mukilteo%2C-wa-in-mukilteo-at-pacific-defense) |
 | 🏫 | Carnival Corporation | Intern, Crew Operations BI Report Developer | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14495?utm_source=aprameyak) |
 | 🏫 | Carnival Corporation | Intern, AI-Powered Competitive Intelligence & Revenue Analytics | Seattle, WA | 2026-12-03 | 2026-12-03 | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/14511?utm_source=aprameyak) |
