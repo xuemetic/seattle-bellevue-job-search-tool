@@ -1,11 +1,12 @@
 # Open matching jobs
 
-_1021 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1023 full-time roles and 588 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🎓 | Identity Digital | Software Engineer 1 | Bellevue, WA | 2026-12-26 | 2026-12-26 | [apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) |
 | 🎓 | ByteDance | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | Seattle, Washington | 2026-12-24 | 2026-12-25 | [apply](https://joinbytedance.com/search/7623550778255165701?utm_source=zapply) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning | Seattle, WA | 2026-12-24 | 2026-12-24 | [apply](https://go.vansh.nyc/28W) |
 | 🎓 | Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA; Bellevue, WA | 2026-12-24 | 2026-12-24 | [apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
@@ -116,6 +117,7 @@ _1021 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false) |
 | 🎓 | ITC Federal | Data Scientist | Redmond, WA | 2026-12-01 | 2026-12-01 | [apply](https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false) |
+| 🎓 | Palantir Technologies | Software Engineer, New Grad - Production Infrastructure | Seattle, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Just Appraised | GTM Engineer | Greater Seattle Metropolitan Area, United States | 2026-12-01 | 2026-12-02 | [apply](https://jobright.ai/jobs/info/6b0f9e2aa4a88ed18814dd0d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Nintendo | Assoc Digital Operations Specialist - eShop | Redmond, WA, United States | 2026-12-01 | 2026-12-01 | [apply](https://jobright.ai/jobs/info/6af2177762fb9f5fcd89391d?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Amazon | Quality Assurance Engineer, Summer US 2027 | Seattle, Washington, USA; US, WA, Seattle | 2026-12-01 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10618475/quality-assurance-engineer-summer-us-2027) |
@@ -143,6 +145,7 @@ _1021 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) |
 | 🎓 | Amazon | New Grad 2027: Front-End Engineer | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://go.vansh.nyc/1Iv) |
 | 🎓 | Serko | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply) |
+| 🎓 | Twitch | Software Engineer I - Engagement Growth | Seattle, WA, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6ad92836950ef68d5184eb4f?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Axon | Unity Developer - Internal Tools | Seattle, Washington, United States | 2026-11-24 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6af34f4380020ca3a89745ae?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Serko Ltd | Software Engineer 1 | Seattle, WA | 2026-11-24 | 2026-11-30 | [apply](https://jobs.workable.com/view/tja2RLmDxi4fs9WjwRwRRa/hybrid-software-engineer-1-in-seattle-at-serko-ltd) |
 | 🎓 | Serko | Software Engineer 1 | Seattle, Washington, United States | 2026-11-23 | 2026-11-30 | [apply](https://jobright.ai/jobs/info/6b05239713646880439e7064?utm_campaign=Software%20Engineering&utm_source=1103) |
@@ -349,7 +352,6 @@ _1021 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Amazon | Software Privacy Engineer - Multiple Teams | Bellevue, WA | 2026-09-12 | 2026-11-30 | [apply](https://amazon.jobs/en/jobs/10538147/software-privacy-engineer-trust-platform-automation-devices-services-trust-privacy-and-accessibility-tpa) |
 | 🎓 | DoorDash | Software Engineer 1 - Entry-Level | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8163709) |
 | 🎓 | DoorDash | New Grad 2027: Software Engineer I | Seattle, WA | 2026-09-04 | 2026-11-30 | [apply](https://go.vansh.nyc/Nh) |
-| 🎓 | Microsoft | Data Scientist - Product Analytics - XBOX Growth | Redmond, WA +1 | 2026-09-03 | 2026-12-05 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556988108) |
 | 🎓 | Stripe | Software Engineer New Grad | Seattle, WA | 2026-09-01 | 2026-11-30 | [apply](https://stripe.com/jobs/search?gh_jid=8128744) |
 | 🎓 | Blue Origin | Avionics / Embedded Software Engineer I - Early Career - 2027 Starts | Seattle, WA +4 | 2026-09-01 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324) |
 | 🎓 | Blue Origin | Software Development Engineer I - Early Career - 2027 Starts | Seattle, WA +4 | 2026-09-01 | 2026-11-30 | [apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326) |
@@ -804,8 +806,6 @@ _1021 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. 
 |  | Baseten | Product Platform - Product Engineer | Seattle | 2026-10-22 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/baseten/7428d7cc-36d7-4d02-b19a-bd558fba6751) |
 |  | Verkada | Channel Solutions Engineer | Seattle, WA United States | 2026-10-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/verkada/jobs/5271745007) |
 |  | Integrate | Backend Engineer | Seattle, WA | 2026-10-21 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/integrate/4cfdbdb6-76c2-42e3-a77e-722b5a353516) |
-|  | SpaceX | Data Engineer (Starlink Mobile) | Redmond, WA | 2026-10-21 | 2026-11-30 | [apply](https://boards.greenhouse.io/spacex/jobs/8694609002?gh_jid=8694609002) |
-|  | Tanium | AI Research Scientist | Bellevue, WA (Hybrid) | 2026-10-21 | 2026-11-30 | [apply](https://job-boards.greenhouse.io/tanium/jobs/8232146) |
 
 ## Internships
 
@@ -813,7 +813,9 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | Allen Institute | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health | Seattle, WA | 2026-12-26 | 2026-12-26 | [apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply) |
 | 🏫 | The Energy Authority | Energy Market Analytics Intern | Bellevue, WA | 2026-12-26 | 2026-12-26 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) |
+| 🏫 | Docusign | Software Engineer Intern | Seattle, Washington, United States | 2026-12-26 | 2026-12-26 | [apply](https://jobright.ai/jobs/info/6b2312931088b4cc18e46dca?utm_campaign=1079&utm_source=git) |
 | 🏫 | ConnectPrep | Data Analyst Intern | Washington | 2026-12-25 | 2026-12-25 | [apply](https://apply.workable.com/connectprep/j/620BFD5091/apply) |
 | 🏫 | Docusign | Software Engineer Intern | Seattle, Washington, United States | 2026-12-24 | 2026-12-24 | [apply](https://jobright.ai/jobs/info/6b231289714c4b0694cf1ad7?utm_campaign=1079&utm_source=git) |
 | 🏫 | T-Mobile | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, WA | 2026-12-24 | 2026-12-24 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137?utm_source=aprameyak) |
