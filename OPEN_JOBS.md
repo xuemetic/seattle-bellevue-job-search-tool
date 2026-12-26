@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1020 full-time roles and 586 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1020 full-time roles and 582 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -953,10 +953,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-19 | [apply](https://apply.workable.com/j/AB9A181560) |
 | 🏫 | Microsoft | Research Intern - AI Systems Architecture and Efficient LLM Inference | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557079428) |
-| 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/digital-control/j/AB9A181560/) |
 | 🏫 | NVIDIA | Compiler Software Engineering Intern - Summer 2027 | Redmond, WA | 2026-11-25 | 2026-12-01 | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
-| 🏫 | ConnectPrep | Data Analyst Intern | Washington | 2026-11-25 | 2026-12-01 | [apply](https://apply.workable.com/connectprep/j/9F465A2E1A/apply) |
-| 🏫 | Digital Control Inc. | Software Engineering Intern | Kent, WA | 2026-11-25 | 2026-12-01 | [apply](https://jobs.workable.com/view/joECwE3UKLuR3bn7TRoLa5/software-engineering-intern-in-kent-at-digital-control-inc.) |
 | 🏫 | Meta | Research Scientist Intern - Machine Learning for Robust 3D Perception | Redmond, WA | 2026-11-24 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/1482835147112669) |
 | 🏫 | Meta | Research Scientist Intern - Spatial-temporal Consistent 4D Generation | Redmond, WA | 2026-11-23 | 2026-12-01 | [apply](https://www.metacareers.com/jobs/2357948038329505) |
 | 🏫 | Anduril | 2027 Systems Engineer Intern | Seattle, WA | 2026-11-23 | 2026-12-01 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007&utm_source=aprameyak) |
@@ -1127,7 +1124,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Amazon | Network Development Engineer Intern, 2027 Summer | Seattle, WA | 2026-10-27 | 2026-12-01 | [apply](https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer) |
 | 🏫 | Visa | 2027 Sophomore Internship Program - Software Engineer Intern, Bellevue | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-1?utm_source=aprameyak) |
 | 🏫 | Visa | 2027 Sophomore Internship Program - Software Engineer Intern, Bellevue | Bellevue, WA | 2026-10-27 | 2026-12-01 | [apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-2?utm_source=aprameyak) |
-| 🏫 | jpmorgan | 2027 Machine Learning Center of Excellence (Quant AI) - Summer Associate | Seattle, WA, United States | 2026-10-27 | 2026-12-01 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936) |
 | 🏫 | The Allen Institute for AI | Research Intern - Open Ecosystem | Seattle, WA | 2026-10-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/thealleninstitute/jobs/8319350) |
 | 🏫 | Atlassian | AI Researcher Intern | Seattle, WA | 2026-10-26 | 2026-12-01 | [apply](https://campus-americas.icims.com/jobs/26246/ai-researcher-%28phd%29%2c-2027-graduate-u.s./job) |
 | 🏫 | Adobe | Machine Learning Engineer Intern | Seattle, WA | 2026-10-24 | 2026-12-01 | [apply](https://go.vansh.nyc/BO) |
