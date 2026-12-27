@@ -1,12 +1,14 @@
 # Open matching jobs
 
-_1076 full-time roles and 590 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1078 full-time roles and 589 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🎓 | Identity Digital | Software Engineer 1 | Bellevue, WA | 2026-12-26 | 2026-12-26 | [apply](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) |
+| 🎓 | ByteDance | Software Engineer Graduate (AI Infrastructure-Compute Efficiency & Scheduling) - 2027 Start | Seattle, WA | 2026-12-26 | 2026-12-27 | [apply](https://trueinterview.io/jobs/bytedance-software-engineer-graduate-ai-infrastructure-compute-d238d788ba73) |
+| 🎓 | Strive Solutions | Autonomous Simulation Software Engineer | Lynnwood, WA | 2026-12-26 | 2026-12-27 | [apply](https://trueinterview.io/jobs/strive-solutions-autonomous-simulation-software-engineer-dd80dda7afbd) |
 | 🎓 | ByteDance | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | Seattle, Washington | 2026-12-24 | 2026-12-25 | [apply](https://joinbytedance.com/search/7623550778255165701?utm_source=zapply) |
 | 🎓 | Amazon | New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning | Seattle, WA | 2026-12-24 | 2026-12-24 | [apply](https://go.vansh.nyc/28W) |
 | 🎓 | Amazon | Software Development Engineer - Machine Learning/Automated Reasoning | Seattle, WA; Bellevue, WA | 2026-12-24 | 2026-12-24 | [apply](https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
@@ -804,8 +806,6 @@ _1076 full-time roles and 590 internships. 🎓 = looks entry-level / new-grad. 
 |  | Salesforce | Forward Deployed Engineer (FDE) — Agentforce Orchestration | 11 Locations incl. Seattle-area WA | 2026-11-05 | 2026-12-05 | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Forward-Deployed-Engineer--FDE----Agentforce-Orchestration_JR357427) |
 |  | Superhuman | Product Security Engineer | Hub - Seattle | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/02c04fe5-783c-4011-b730-96d53db6f863) |
 |  | Crusoe | People Research Scientist | Bellevue, WA - US | 2026-11-04 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/Crusoe/2601c3ec-318b-42f8-ab43-793bb7c4d2ba) |
-|  | Writer | Software engineer, generative AI | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1) |
-|  | Writer | Software engineer, agents | Seattle, WA | 2026-11-03 | 2026-11-30 | [apply](https://jobs.ashbyhq.com/WRITER/ce86adec-e8ce-4bbf-a706-43795a982de6) |
 
 ## Internships
 
@@ -954,7 +954,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
 | 🏫 | Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | 2026-11-27 | 2026-12-26 | [apply](https://trueinterview.io/jobs/microsoft-research-intern-efficient-ai-software-systems-99f0f92959b8) |
-| 🏫 | Atoms | Software Engineering Intern - 2027 Summer Term | Seattle, WA | 2026-11-27 | 2026-12-01 | [apply](https://grnh.se/bbtj7od12us) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | 🏫 | Microsoft | Research Intern - Research in Software Engineering, ML Systems, Agents | Redmond, WA | 2026-11-26 | 2026-12-25 | [apply](https://trueinterview.io/jobs/microsoft-research-intern-research-in-software-engineering-ml-4dc2dc86180a) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
