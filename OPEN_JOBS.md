@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1077 full-time roles and 589 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1077 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -492,7 +492,6 @@ _1077 full-time roles and 589 internships. 🎓 = looks entry-level / new-grad. 
 |  | TikTok | Applied Scientist - Privacy Innovation Lab | Seattle, Washington |  | 2026-12-22 | [apply](https://lifeattiktok.com/search/7704852116641188149) |
 |  | Braintrust | Software Engineer, Client Infrastructure | Seattle | 2026-12-22 | 2026-12-22 | [apply](https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8) |
 |  | Braintrust | Software Engineer, Managed Agents | Seattle | 2026-12-22 | 2026-12-22 | [apply](https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da) |
-|  | Amazon | Software Dev Engineer, Key Management Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service) |
 |  | Amazon | Software Dev Engineer, Key Management Service | Seattle, Washington, USA; US, WA, Seattle | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10635474/software-dev-engineer-key-management-service) |
 |  | Amazon | Systems Development Engineer, AWS Generative AI & ML Servers | Seattle, Washington, USA; US, WA, Seattle | 2026-12-22 | 2026-12-22 | [apply](https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers) |
 |  | Apple | Compute Runtime Software Engineer | Seattle | 2026-12-22 | 2026-12-22 | [apply](https://jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer) |
@@ -518,6 +517,7 @@ _1077 full-time roles and 589 internships. 🎓 = looks entry-level / new-grad. 
 |  | SpaceX | Software Security Engineer, Access Control and Secrets (Starlink)  | Redmond, WA | 2026-12-17 | 2026-12-17 | [apply](https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002) |
 |  | Amazon | Software Development Engineer, Amazon Customer Service  | Seattle, Washington, USA; US, WA, Seattle | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632577/software-development-engineer-amazon-customer-service) |
 |  | Amazon | Software Development Engineer, Agentic AI, Velocity Labs | Seattle, Washington, USA; US, WA, Seattle | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632116/software-development-engineer-agentic-ai-velocity-labs) |
+|  | Amazon | Embedded Software Engineer, Leo Autopilot | Redmond, Washington, USA; US, WA, Redmond | 2026-12-17 | 2026-12-17 | [apply](https://www.amazon.jobs/en/jobs/10632106/embedded-software-engineer-leo-autopilot) |
 |  | Apple |  Analytics Quality, Tools & Automation Engineer  | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200701054/analytics-quality-tools-automation-engineer) |
 |  | Apple | AI Security Engineer - Red Team | Seattle | 2026-12-17 | 2026-12-17 | [apply](https://jobs.apple.com/en-us/details/200690603/ai-security-engineer-red-team) |
 |  | Writer | Design engineer (US) | Seattle, WA | 2026-12-16 | 2026-12-16 | [apply](https://jobs.ashbyhq.com/WRITER/790a5187-c304-496c-9d45-2028815649a4) |
@@ -817,7 +817,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Pinterest | Master's Data Science Internship 2027 (USA) | Seattle, WA | 2026-12-26 | 2026-12-27 | [apply](https://trueinterview.io/jobs/pinterest-master-s-data-science-internship-2027-usa-0fdb17a5f78c) |
 | 🏫 | Allen Institute | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health | Seattle, WA | 2026-12-26 | 2026-12-26 | [apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply) |
 | 🏫 | The Energy Authority | Energy Market Analytics Intern | Bellevue, WA | 2026-12-26 | 2026-12-26 | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) |
-| 🏫 | Docusign | Software Engineer Intern | Seattle, Washington, United States | 2026-12-26 | 2026-12-26 | [apply](https://jobright.ai/jobs/info/6b2312931088b4cc18e46dca?utm_campaign=1079&utm_source=git) |
 | 🏫 | ConnectPrep | Data Analyst Intern | Washington | 2026-12-25 | 2026-12-25 | [apply](https://apply.workable.com/connectprep/j/620BFD5091/apply) |
 | 🏫 | T-Mobile | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, WA | 2026-12-24 | 2026-12-24 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137?utm_source=aprameyak) |
 | 🏫 | VIAVI | Software Engineering Co-Op | Bothell, WA | 2026-12-23 | 2026-12-24 | [apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
@@ -954,7 +953,6 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Microsoft | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922922) |
 | 🏫 | Microsoft | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922929) |
 | 🏫 | Microsoft | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | United States, Washington, Redmond | 2026-12-01 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393556922923) |
-| 🏫 | Microsoft | Research Intern - Efficient AI Software Systems | Redmond, WA | 2026-11-27 | 2026-12-26 | [apply](https://trueinterview.io/jobs/microsoft-research-intern-efficient-ai-software-systems-99f0f92959b8) |
 | 🏫 | Atoms | Software Engineer Intern | Seattle, WA | 2026-11-26 | 2026-12-01 | [apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) |
 | 🏫 | Digital Control | Software Engineering Intern | Kent, WA | 2026-11-26 | 2026-12-01 | [apply](https://go.vansh.nyc/1K0) |
 | 🏫 | Microsoft | Research Intern - Machine Learning for Biology and Healthcare | Redmond, WA | 2026-11-26 | 2026-12-01 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557097217) |
