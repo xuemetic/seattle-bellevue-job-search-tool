@@ -910,6 +910,20 @@
    "title": "Software Engineer, Backend \u2013 Webex Signaling",
    "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Seattle-Washington-US/Software-Engineer--Backend---Webex-Signaling_2025041"
   },
+  "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Redmond-WA/Software-Engineer---Sensor--SaO--Hybrid-_R29874": {
+   "company": "CrowdStrike",
+   "ct": "crowdstrike|software engineer sensor sensor performance and stability",
+   "entry": false,
+   "first_seen": 1798497059,
+   "intern": false,
+   "last_seen": 1798497059,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1798497134.8149846,
+   "source": "workday:CrowdStrike",
+   "title": "Software Engineer \u2013 Sensor, Sensor Performance and Stability (Hybrid)",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Redmond-WA/Software-Engineer---Sensor--SaO--Hybrid-_R29874"
+  },
   "crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035": {
    "company": "CrowdStrike",
    "ct": "crowdstrike|it launch intern summer",
@@ -1904,6 +1918,20 @@
    "title": "Research Scientist, Research",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Language-for-Personalization_R0044935"
   },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Research_R0047874-1": {
+   "company": "Snap",
+   "ct": "snap|research scientist research",
+   "entry": false,
+   "first_seen": 1798497059,
+   "intern": false,
+   "last_seen": 1798497059,
+   "loc": "2 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1798497130.8850985,
+   "source": "workday:Snap",
+   "title": "Research Scientist, Research",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Research_R0047874-1"
+  },
   "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1": {
    "company": "Snap",
    "ct": "snap|software engineer c specs",
@@ -2071,6 +2099,20 @@
    "source": "workday:University of Washington",
    "title": "AI Security Engineer",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000135281"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000140100": {
+   "company": "University of Washington",
+   "ct": "university of washington|ai security engineer",
+   "entry": false,
+   "first_seen": 1798497059,
+   "intern": false,
+   "last_seen": 1798497059,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798497153.3619869,
+   "source": "workday:University of Washington",
+   "title": "AI Security Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000140100"
   },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Application-Developer_REQ-0000138758": {
    "company": "University of Washington",
@@ -2400,7 +2442,7 @@
    "entry": false,
    "first_seen": 1797457011,
    "intern": false,
-   "last_seen": 1797874813.282088,
+   "last_seen": 1798497059.7619307,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797457117.4279695,
@@ -2451,7 +2493,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1798451640,
+ "saved_at": 1798497177,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
