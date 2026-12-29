@@ -1,20 +1,20 @@
 # Job-type trends
 
-_Updated 2026-12-28 21:03 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
+_Updated 2026-12-29 03:37 UTC. Unique full-time roles (internships excluded) that were posted, or first appeared, in each 7-day window. Roles from sources without posting dates only count once jobwatch has seen them appear as new._
 
-## Last 7 days: 51 roles (previous 7 days: 123)
+## Last 7 days: 46 roles (previous 7 days: 113)
 
-Plus **14 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md.
+Plus **13 internships** (previous 7 days: 41), listed separately in OPEN_JOBS.md.
 
 | # | Job type | Roles | Share | Prev. week | Change |
 |---|---|---|---|---|---|
-| 1 | General SWE / SDE | 20 | 39% | 43 | -23 |
-| 2 | ML / AI / applied science | 17 | 33% | 31 | -14 |
-| 3 | Infra / cloud / DevOps / SRE | 7 | 14% | 15 | -8 |
-| 4 | Security | 5 | 10% | 9 | -4 |
-| 5 | Embedded / firmware / hardware | 1 | 2% | 3 | -2 |
-| 6 | Other | 1 | 2% | 5 | -4 |
-| - | Data engineering / analytics | 0 | 0% | 11 | -11 |
+| 1 | ML / AI / applied science | 18 | 39% | 28 | -10 |
+| 2 | General SWE / SDE | 16 | 35% | 42 | -26 |
+| 3 | Security | 5 | 11% | 7 | -2 |
+| 4 | Infra / cloud / DevOps / SRE | 4 | 9% | 15 | -11 |
+| 5 | Other | 2 | 4% | 5 | -3 |
+| 6 | Embedded / firmware / hardware | 1 | 2% | 1 | +0 |
+| - | Data engineering / analytics | 0 | 0% | 9 | -9 |
 | - | Frontend / mobile / XR | 0 | 0% | 2 | -2 |
 | - | QA / test automation | 0 | 0% | 3 | -3 |
 | - | Solutions / support / sales eng | 0 | 0% | 1 | -1 |
@@ -23,28 +23,28 @@ Plus **14 internships** (previous 7 days: 45), listed separately in OPEN_JOBS.md
 
 | Job type | this wk | 1 wk ago | 2 wk ago | 3 wk ago |
 |---|---|---|---|---|
-| Data engineering / analytics | 0 | 11 | 5 | 4 |
-| ML / AI / applied science | 17 | 31 | 21 | 31 |
-| Security | 5 | 9 | 5 | 10 |
-| QA / test automation | 0 | 3 | 6 | 6 |
-| Embedded / firmware / hardware | 1 | 3 | 8 | 10 |
-| Infra / cloud / DevOps / SRE | 7 | 15 | 25 | 28 |
-| Frontend / mobile / XR | 0 | 2 | 4 | 7 |
+| Data engineering / analytics | 0 | 9 | 9 | 3 |
+| ML / AI / applied science | 18 | 28 | 22 | 31 |
+| Security | 5 | 7 | 6 | 8 |
+| QA / test automation | 0 | 3 | 6 | 5 |
+| Embedded / firmware / hardware | 1 | 1 | 8 | 11 |
+| Infra / cloud / DevOps / SRE | 4 | 15 | 24 | 30 |
+| Frontend / mobile / XR | 0 | 2 | 4 | 5 |
 | Solutions / support / sales eng | 0 | 1 | 3 | 5 |
-| General SWE / SDE | 20 | 43 | 92 | 74 |
-| Other | 1 | 5 | 4 | 5 |
-| **Total full-time** | 51 | 123 | 173 | 180 |
-| Internships | 14 | 45 | 80 | 95 |
+| General SWE / SDE | 16 | 42 | 89 | 77 |
+| Other | 2 | 5 | 4 | 3 |
+| **Total full-time** | 46 | 113 | 175 | 178 |
+| Internships | 13 | 41 | 71 | 105 |
 
 ## Most active companies, last 7 days
 
-- Amazon: 11
+- Amazon: 8
 - ByteDance: 7
-- Apple: 2
-- Braintrust: 2
-- Goldman Sachs: 2
+- University of Washington: 4
 - Lambda: 2
 - SpaceX: 2
 - The Pokemon Company: 2
-- University of Washington: 2
 - Adobe: 1
+- Amazon Web Services (AWS): 1
+- Apple: 1
+- Blue Origin: 1
