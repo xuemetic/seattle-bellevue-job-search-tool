@@ -4553,7 +4553,7 @@
    "entry": false,
    "first_seen": 1797528623,
    "intern": false,
-   "last_seen": 1798453707.3943436,
+   "last_seen": 1798571417.8474855,
    "loc": "Redmond, Washington, USA; US, WA, Redmond",
    "new": true,
    "posted": 1797465600.0,
@@ -17386,6 +17386,20 @@
    "title": "Machine Learning Engineer, Radar",
    "url": "https://stripe.com/jobs/search?gh_jid=8243617"
   },
+  "greenhouse.io/job/8244906003": {
+   "company": "SoFi",
+   "ct": "sofi|cybersecurity incident commander",
+   "entry": false,
+   "first_seen": 1798571417,
+   "intern": false,
+   "last_seen": 1798571417,
+   "loc": "WA - Seattle",
+   "new": true,
+   "posted": 1798570443.0,
+   "source": "greenhouse:SoFi",
+   "title": "Cybersecurity Incident Commander",
+   "url": "https://sofi.com/careers/job/8244906003?gh_jid=8244906003"
+  },
   "greenhouse.io/job/8263726": {
    "company": "DoorDash",
    "ct": "doordash|software engineer ml serving platform",
@@ -19668,6 +19682,20 @@
    "source": "greenhouse:SpaceX",
    "title": "Security Engineer (Identity and Access Management)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002"
+  },
+  "greenhouse.io/job/8996194002": {
+   "company": "SpaceX",
+   "ct": "spacex|design verification engineer silicon engineering",
+   "entry": true,
+   "first_seen": 1798571417,
+   "intern": false,
+   "last_seen": 1798571417,
+   "loc": "Redmond, WA",
+   "new": true,
+   "posted": 1798567818.1000383,
+   "source": "markdown:zapply-swe-2027",
+   "title": "Design Verification Engineer (Silicon Engineering)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8996194002?gh_jid=8996194002&utm_source=zapply"
   },
   "greenhouse.io/job/9000399002": {
    "company": "SpaceX",
@@ -23864,6 +23892,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer",
    "url": "https://jobright.ai/jobs/info/6b32f9cd241a73c892d4e1b8?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b33bea9cf95b79b8de63252": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer",
+   "entry": true,
+   "first_seen": 1798571417,
+   "intern": false,
+   "last_seen": 1798571417,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1798502400.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer",
+   "url": "https://jobright.ai/jobs/info/6b33bea9cf95b79b8de63252?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -37540,6 +37582,20 @@
    "title": "Software Engineer Graduate (AI Infrastructure-Compute Efficiency & Scheduling) - 2027 Start",
    "url": "https://trueinterview.io/jobs/bytedance-software-engineer-graduate-ai-infrastructure-compute-d238d788ba73"
   },
+  "trueinterview.io/jobs/bytedance-software-engineer-intern-ai-infra-compute-2027-summer-e8563d49d4f3": {
+   "company": "ByteDance",
+   "ct": "bytedance|software engineer intern ai infra compute summer",
+   "entry": false,
+   "first_seen": 1798571417,
+   "intern": true,
+   "last_seen": 1798571417,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798540892.0,
+   "source": "jsonfeed:kevin-interns-2027",
+   "title": "Software Engineer Intern (AI Infra Compute) - 2027 Summer",
+   "url": "https://trueinterview.io/jobs/bytedance-software-engineer-intern-ai-infra-compute-2027-summer-e8563d49d4f3"
+  },
   "trueinterview.io/jobs/constellation-space-yc26-machine-learning-intern-winter-spring-e276713e534b": {
    "company": "Constellation Space (YC26)",
    "ct": "constellation space yc26|machine learning intern winter spring",
@@ -41094,8 +41150,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 5066,
- "saved_at": 1798544453,
+ "run_n": 5067,
+ "saved_at": 1798571454,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -41896,7 +41952,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 560,
+   "fail": 561,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
