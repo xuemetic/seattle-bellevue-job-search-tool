@@ -1098,7 +1098,7 @@
    "entry": false,
    "first_seen": 1797009354,
    "intern": false,
-   "last_seen": 1797201410.3107448,
+   "last_seen": 1798593484.685721,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797009413.8885329,
@@ -1924,7 +1924,7 @@
    "entry": false,
    "first_seen": 1798497059,
    "intern": false,
-   "last_seen": 1798497059,
+   "last_seen": 1798593484.685721,
    "loc": "2 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1798497130.8850985,
@@ -1945,6 +1945,20 @@
    "source": "workday:Snap",
    "title": "Software Engineer, C++, Specs",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs--Level-4_R0047693-1"
+  },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-4--Enterprise-Infrastructure-Security_R0047906-1": {
+   "company": "Snap",
+   "ct": "snap|security engineer level 4 enterprise infrastructure security",
+   "entry": false,
+   "first_seen": 1798593484,
+   "intern": false,
+   "last_seen": 1798593484,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1798593555.0173106,
+   "source": "workday:Snap",
+   "title": "Security Engineer, Level 4, Enterprise Infrastructure Security",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-4--Enterprise-Infrastructure-Security_R0047906-1"
   },
   "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Security-Engineer--Level-5--Detection---Response_H226SE6": {
    "company": "Snap",
@@ -1987,6 +2001,20 @@
    "source": "workday:Snap",
    "title": "Security Engineer, Level 4, Offensive Security",
    "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Sunnyvale-California/Security-Engineer--Level-4--Offensive-Security_R0047780"
+  },
+  "wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Sunnyvale-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2": {
+   "company": "Snap",
+   "ct": "snap|software engineer ml infrastructure level 4 ml platform experience",
+   "entry": false,
+   "first_seen": 1798593484,
+   "intern": false,
+   "last_seen": 1798593484,
+   "loc": "3 Locations incl. Seattle-area WA",
+   "new": true,
+   "posted": 1798593555.01728,
+   "source": "workday:Snap",
+   "title": "Software Engineer, ML Infrastructure, Level 4, ML Platform Experience",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Sunnyvale-California/Software-Engineer--ML-Infrastructure--Level-4--ML-Platform-Experience_R0047736-2"
   },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Division-of-Infectious-Disease-Diagnostics--DIDD-_REQ-0000138141-1": {
    "company": "University of Washington",
@@ -2050,7 +2078,7 @@
    "entry": false,
    "first_seen": 1798499215,
    "intern": false,
-   "last_seen": 1798499215,
+   "last_seen": 1798593484.685721,
    "loc": "Renton, WA",
    "new": true,
    "posted": 1798499326.5962427,
@@ -2064,7 +2092,7 @@
    "entry": false,
    "first_seen": 1798499215,
    "intern": false,
-   "last_seen": 1798499215,
+   "last_seen": 1798593484.685721,
    "loc": "Renton, WA",
    "new": true,
    "posted": 1798499326.5962498,
@@ -2134,7 +2162,7 @@
    "entry": false,
    "first_seen": 1798497059,
    "intern": false,
-   "last_seen": 1798497059,
+   "last_seen": 1798593484.685721,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1798497153.3619869,
@@ -2197,6 +2225,20 @@
    "source": "workday:University of Washington",
    "title": "ERC Citizen Developer",
    "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/ERC-Intelligent-Automation-Analyst_REQ-0000136936"
+  },
+  "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Forward-Deployed-AI-Engineer_REQ-0000140187": {
+   "company": "University of Washington",
+   "ct": "university of washington|forward deployed ai engineer",
+   "entry": false,
+   "first_seen": 1798593484,
+   "intern": false,
+   "last_seen": 1798593484,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798593577.274209,
+   "source": "workday:University of Washington",
+   "title": "Forward Deployed AI Engineer",
+   "url": "https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Forward-Deployed-AI-Engineer_REQ-0000140187"
   },
   "wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/Full-Stack-Developer_REQ-0000138749": {
    "company": "University of Washington",
@@ -2470,7 +2512,7 @@
    "entry": false,
    "first_seen": 1797457011,
    "intern": false,
-   "last_seen": 1798497059.7619307,
+   "last_seen": 1798593484.685721,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797457117.4279695,
@@ -2521,7 +2563,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1798533533,
+ "saved_at": 1798593595,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
