@@ -1684,6 +1684,20 @@
    "title": "Software Development Engineer, WW Stores FinTech",
    "url": "https://www.amazon.jobs/jobs/10595040/software-development-engineer-ww-stores-fintech?cmpid=DA_INAD200785B"
   },
+  "amazon.jobs/job/10595517": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer i",
+   "entry": true,
+   "first_seen": 1798666155,
+   "intern": false,
+   "last_seen": 1798666155,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1793664000.0,
+   "source": "jsonfeed:applyguy-2027",
+   "title": "Software Development Engineer I",
+   "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i"
+  },
   "amazon.jobs/job/10595778": {
    "company": "Amazon.com",
    "ct": "amazon com|system development engineer leo network services",
@@ -17448,7 +17462,7 @@
    "entry": false,
    "first_seen": 1798571417,
    "intern": false,
-   "last_seen": 1798571417,
+   "last_seen": 1798666155.166845,
    "loc": "WA - Seattle",
    "new": true,
    "posted": 1798570443.0,
@@ -19759,7 +19773,7 @@
    "entry": true,
    "first_seen": 1798571417,
    "intern": false,
-   "last_seen": 1798571417,
+   "last_seen": 1798666155.166845,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1798567818.1000383,
@@ -20896,7 +20910,7 @@
    "ct": "stoke space|software integration engineer hil",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797995541.148784,
+   "last_seen": 1798666155.166845,
    "loc": "Kent, Washington, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -24060,6 +24074,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Software Engineer",
    "url": "https://jobright.ai/jobs/info/6b34f41a15592f2f616f755e?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b35400e4aff1da020ca411f": {
+   "company": "Microsoft",
+   "ct": "microsoft|software engineer ctj poly",
+   "entry": true,
+   "first_seen": 1798666155,
+   "intern": false,
+   "last_seen": 1798666155,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1798588800.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Engineer- CTJ - POLY",
+   "url": "https://jobright.ai/jobs/info/6b35400e4aff1da020ca411f?utm_campaign=Software%20Engineering&utm_source=1103"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -37784,7 +37812,7 @@
    "entry": false,
    "first_seen": 1798571417,
    "intern": true,
-   "last_seen": 1798571417,
+   "last_seen": 1798666155.166845,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1798540892.0,
@@ -37875,6 +37903,20 @@
    "source": "jsonfeed:kevin-2027",
    "title": "Azure Security Automation Engineer",
    "url": "https://trueinterview.io/jobs/k-and-k-global-talent-solutions-inc-azure-security-automation-03a566a43bc7"
+  },
+  "trueinterview.io/jobs/ltm-java-full-stack-developer-c0c75bc3f7e4": {
+   "company": "LTM",
+   "ct": "ltm|java full stack developer",
+   "entry": true,
+   "first_seen": 1798666155,
+   "intern": false,
+   "last_seen": 1798666155,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798661755.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Java Full Stack Developer",
+   "url": "https://trueinterview.io/jobs/ltm-java-full-stack-developer-c0c75bc3f7e4"
   },
   "trueinterview.io/jobs/meta-research-science-intern-optimization-and-ml-7ae202162b71": {
    "company": "Meta",
@@ -38176,7 +38218,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1798515473.5009193,
+   "last_seen": 1798666155.166845,
    "loc": "Seattle, WA",
    "new": false,
    "posted": 1792660213.2180667,
@@ -38439,6 +38481,20 @@
    "source": "markdown:speedyapply-interns-2027",
    "title": "Software Engineering Co-Op",
    "url": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457"
+  },
+  "visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2": {
+   "company": "Visa",
+   "ct": "visa|software engineer",
+   "entry": true,
+   "first_seen": 1798666155,
+   "intern": false,
+   "last_seen": 1798666155,
+   "loc": "Bellevue, WA",
+   "new": true,
+   "posted": 1798588800,
+   "source": "simplify:newgrad",
+   "title": "Software Engineer",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2"
   },
   "visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-2": {
    "company": "Visa",
@@ -41346,8 +41402,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 5070,
- "saved_at": 1798643979,
+ "run_n": 5071,
+ "saved_at": 1798666185,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -42148,7 +42204,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 564,
+   "fail": 565,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
