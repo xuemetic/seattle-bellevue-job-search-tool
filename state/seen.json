@@ -1690,7 +1690,7 @@
    "entry": true,
    "first_seen": 1798666155,
    "intern": false,
-   "last_seen": 1798666155,
+   "last_seen": 1798756103.328757,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1793664000.0,
@@ -3118,6 +3118,20 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, Eva Trust Team",
    "url": "https://www.amazon.jobs/en/jobs/10617882/software-development-engineer-eva-trust-team"
+  },
+  "amazon.jobs/job/10617932": {
+   "company": "Amazon",
+   "ct": "amazon|front end engineer ii amazon connect contact control panel",
+   "entry": true,
+   "first_seen": 1798756103,
+   "intern": false,
+   "last_seen": 1798756103,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1795040903.465566,
+   "source": "markdown:speedyapply-2027",
+   "title": "Front End Engineer II - Amazon Connect - Contact Control Panel",
+   "url": "https://www.amazon.jobs/jobs/10617932/apply"
   },
   "amazon.jobs/job/10618311": {
    "company": "Amazon",
@@ -5050,6 +5064,20 @@
    "source": "amazon:seattle-area",
    "title": "Software Development Engineer, Amazon Legal Technologies",
    "url": "https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies"
+  },
+  "amazon.jobs/job/10640394": {
+   "company": "Amazon",
+   "ct": "amazon|cloud hardware development engineer intern summer",
+   "entry": false,
+   "first_seen": 1798756103,
+   "intern": true,
+   "last_seen": 1798756103,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798676903.5456069,
+   "source": "markdown:zapply-interns-2027",
+   "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+   "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027?utm_source=zapply"
   },
   "amazon.jobs/job/3138361": {
    "company": "Amazon",
@@ -17560,7 +17588,7 @@
    "entry": false,
    "first_seen": 1798571417,
    "intern": false,
-   "last_seen": 1798666155.166845,
+   "last_seen": 1798756103.328757,
    "loc": "WA - Seattle",
    "new": true,
    "posted": 1798570443.0,
@@ -19871,7 +19899,7 @@
    "entry": true,
    "first_seen": 1798571417,
    "intern": false,
-   "last_seen": 1798666155.166845,
+   "last_seen": 1798756103.328757,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1798567818.1000383,
@@ -21036,7 +21064,7 @@
    "ct": "stoke space|software integration engineer hil",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1798666155.166845,
+   "last_seen": 1798756103.328757,
    "loc": "Kent, Washington, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -21159,7 +21187,7 @@
    "entry": true,
    "first_seen": 1796481911,
    "intern": false,
-   "last_seen": 1797347711.2403817,
+   "last_seen": 1798756103.328757,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796428800.0,
@@ -21953,6 +21981,20 @@
    "title": "Intern - Software Engineer, Platform Security (NTD)",
    "url": "https://jobright.ai/jobs/info/6ae27b851f9d9308370b28ac?utm_campaign=1079&utm_source=git"
   },
+  "jobright.ai/jobs/info/6ae3700cfb2cd420ace50d17": {
+   "company": "Amazon",
+   "ct": "amazon|software privacy engineer trust platform automation devices services trust privacy and accessibility tpa",
+   "entry": true,
+   "first_seen": 1798756103,
+   "intern": false,
+   "last_seen": 1798756103,
+   "loc": "Bellevue, WA, United States",
+   "new": true,
+   "posted": 1798675200.0,
+   "source": "markdown:jobright-newgrad",
+   "title": "Software Privacy Engineer, Trust Platform & Automation, Devices & Services Trust, Privacy, and Accessibility (TPA)",
+   "url": "https://jobright.ai/jobs/info/6ae3700cfb2cd420ace50d17?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
   "jobright.ai/jobs/info/6ae38eba77c09cb3bd4a6fd3": {
    "company": "Nintendo",
    "ct": "nintendo|intern software engineer connectivity ntd",
@@ -22130,7 +22172,7 @@
    "ct": "amazon|software development engineer amazon leo early career",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1797376211.227027,
+   "last_seen": 1798756103.328757,
    "loc": "Redmond, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -22597,7 +22639,7 @@
    "entry": false,
    "first_seen": 1796856012,
    "intern": true,
-   "last_seen": 1796856012,
+   "last_seen": 1798756103.328757,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796774400.0,
@@ -24221,7 +24263,7 @@
    "entry": true,
    "first_seen": 1798666155,
    "intern": false,
-   "last_seen": 1798666155,
+   "last_seen": 1798756103.328757,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1798588800.0,
@@ -24270,6 +24312,20 @@
    "source": "markdown:jobright-newgrad",
    "title": "Frontend Software Engineer (Multiple Positions)",
    "url": "https://jobright.ai/jobs/info/6b364da86887318a209cfac7?utm_campaign=Software%20Engineering&utm_source=1103"
+  },
+  "jobright.ai/jobs/info/6b367d58d5e448a481eb7b72": {
+   "company": "Microsoft",
+   "ct": "microsoft|research intern firmware security",
+   "entry": false,
+   "first_seen": 1798756103,
+   "intern": true,
+   "last_seen": 1798756103,
+   "loc": "Redmond, WA, United States",
+   "new": true,
+   "posted": 1798675200.0,
+   "source": "markdown:jobright-interns",
+   "title": "Research Intern - Firmware Security",
+   "url": "https://jobright.ai/jobs/info/6b367d58d5e448a481eb7b72?utm_campaign=1079&utm_source=git"
   },
   "jobs.apple.com/en-us/details/200608388/aiml-machine-learning-researcher-mlr": {
    "company": "Apple",
@@ -37904,6 +37960,20 @@
    "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
    "url": "https://trueinterview.io/jobs/amazon-software-development-engineer-machine-learning-automated-39332bdfd8e7"
   },
+  "trueinterview.io/jobs/amazon-web-services-aws-cloud-hardware-engineer-aws-early-career-3eb3afe4ea61": {
+   "company": "Amazon Web Services (AWS)",
+   "ct": "amazon web services aws|cloud hardware engineer aws early career",
+   "entry": true,
+   "first_seen": 1798756103,
+   "intern": false,
+   "last_seen": 1798756103,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798741547.0,
+   "source": "jsonfeed:kevin-2027",
+   "title": "Cloud Hardware Engineer, AWS - Early Career (2027)",
+   "url": "https://trueinterview.io/jobs/amazon-web-services-aws-cloud-hardware-engineer-aws-early-career-3eb3afe4ea61"
+  },
   "trueinterview.io/jobs/amazon-web-services-aws-software-development-engineer-aws-data-db6c6115bbef": {
    "company": "Amazon Web Services (AWS)",
    "ct": "amazon web services aws|software development engineer aws data services early career",
@@ -38008,7 +38078,7 @@
    "entry": false,
    "first_seen": 1798571417,
    "intern": true,
-   "last_seen": 1798666155.166845,
+   "last_seen": 1798756103.328757,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1798540892.0,
@@ -41598,8 +41668,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 5074,
- "saved_at": 1798736111,
+ "run_n": 5075,
+ "saved_at": 1798756132,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -42400,7 +42470,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 568,
+   "fail": 569,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
