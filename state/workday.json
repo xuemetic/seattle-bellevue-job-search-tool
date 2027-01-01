@@ -356,7 +356,7 @@
    "entry": false,
    "first_seen": 1798680111,
    "intern": false,
-   "last_seen": 1798680111,
+   "last_seen": 1798767409.9891405,
    "loc": "3 Locations incl. Seattle-area WA",
    "new": true,
    "posted": 1798680129.6054082,
@@ -1112,7 +1112,7 @@
    "entry": false,
    "first_seen": 1797009354,
    "intern": false,
-   "last_seen": 1798680111.0419562,
+   "last_seen": 1798767409.9891405,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1797009413.8885329,
@@ -2591,7 +2591,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1798766680,
+ "saved_at": 1798767546,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -2681,7 +2681,8 @@
   },
   "workday:Remitly": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1798767409.9891405,
    "sig": "bb88278680c3"
   },
   "workday:Salesforce": {
