@@ -2591,7 +2591,7 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/AV-Engineer_P751376-1"
   }
  },
- "saved_at": 1798761269,
+ "saved_at": 1798762059,
  "seeded": [
   "workday:T-Mobile",
   "workday:Boeing",
@@ -2671,7 +2671,8 @@
   },
   "workday:NVIDIA": {
    "alerted": false,
-   "fail": 0,
+   "fail": 1,
+   "fail_since": 1798762009.6959,
    "sig": "9896d2dfc865"
   },
   "workday:Nordstrom": {
