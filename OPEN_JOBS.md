@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1065 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1064 full-time roles and 591 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -454,6 +454,7 @@ _1065 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | Meta | New Grad 2026: Product Security Engineer | Bellevue, WA | 2025-07-31 | 2026-11-30 | [apply](https://go.vansh.nyc/nu) |
 | 🎓 | Palantir | New Grad: Software Engineer | Seattle, WA | 2025-07-05 | 2026-11-30 | [apply](https://go.vansh.nyc/m0) |
 | 🎓 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | 2025-06-26 | 2026-11-30 | [apply](https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af) |
+|  | SpaceX | Data Engineer, Ground Network Engineering (Gateway) | Redmond, WA | 2026-12-31 | 2027-01-01 | [apply](https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002) |
 |  | Seattle Children's | Data Scientist - Collaborative Computational Biology | Seattle, WA | 2026-12-31 | 2026-12-31 | [apply](https://seattlechildrens.wd5.myworkdayjobs.com/External/job/Seattle-WA/Data-Scientist---Collaborative-Computational-Biology_R265647) |
 |  | Blue Origin | Project Sunrise Orbital Data Center - Orbit Determination & Collision Avoidance Engineer | 3 Locations incl. Seattle-area WA | 2026-12-31 | 2026-12-31 | [apply](https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Project-Sunrise-Orbital-Data-Center---Orbit-Determination---Collision-Avoidance-Engineer_R77715) |
 |  | SpaceX | Process Safety Engineer, Satellites | Redmond, WA | 2026-12-31 | 2026-12-31 | [apply](https://boards.greenhouse.io/spacex/jobs/9003100002?gh_jid=9003100002) |
@@ -468,7 +469,6 @@ _1065 full-time roles and 587 internships. 🎓 = looks entry-level / new-grad. 
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Renton Core Laboratory | Renton, WA | 2026-12-28 | 2026-12-28 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Core-Laboratory_REQ-0000139964-1) |
 |  | University of Washington | Medical Laboratory Scientist Trainee/1, Renton Core Laboratory | Renton, WA | 2026-12-28 | 2026-12-28 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Renton-WA/Medical-Laboratory-Scientist-Trainee-1--Renton-Core-Laboratory_REQ-0000139960-1) |
 |  | University of Washington | AI Security Engineer | Seattle, WA | 2026-12-28 | 2026-12-28 | [apply](https://wd5.myworkdaysite.com/recruiting/uw/UWHires/job/Seattle-WA/AI-Security-Engineer_REQ-0000140100) |
-|  | CrowdStrike | Software Engineer – Sensor, Sensor Performance and Stability (Hybrid) | 2 Locations incl. Seattle-area WA | 2026-12-28 | 2026-12-28 | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Redmond-WA/Software-Engineer---Sensor--SaO--Hybrid-_R29874) |
 |  | Snap | Research Scientist, Research | 2 Locations incl. Seattle-area WA | 2026-12-28 | 2026-12-28 | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Scientist--Research_R0047874-1) |
 |  | Overland AI | Finance Business Partner, Software & Enterprise Technology | Seattle, WA |  | 2026-12-28 | [apply](https://ats.rippling.com/overland-ai/jobs/5d309cfe-69b4-4e08-b8f8-bbcaa15876c9) |
 |  | SpaceX | Security Engineer (Blue Team) | Redmond, WA | 2026-12-28 | 2026-12-28 | [apply](https://boards.greenhouse.io/spacex/jobs/9000399002?gh_jid=9000399002) |
@@ -813,11 +813,13 @@ _Most want students returning to school; check each posting's eligibility (gradu
 
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
+| 🏫 | City of Seattle | Data Analyst Intern | Seattle, WA |  | 2027-01-01 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5589660/data-analyst-intern) |
 | 🏫 | Amazon | Security Engineer Internship – 2027 (US) | Seattle, WA | 2026-12-31 | 2026-12-31 | [apply](https://trueinterview.io/jobs/amazon-security-engineer-internship-2027-us-387cc1736a3f) |
 | 🏫 | Microsoft | Research Intern - Large Language Model Foundations | Redmond, WA | 2026-12-31 | 2026-12-31 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) |
 | 🏫 | Amazon | Cloud Hardware Development Engineer intern, Summer 2027 | Seattle, WA | 2026-12-31 | 2026-12-31 | [apply](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027?utm_source=zapply) |
 | 🏫 | Microsoft | Research Intern - Firmware Security | Redmond, WA, United States | 2026-12-31 | 2026-12-31 | [apply](https://jobright.ai/jobs/info/6b367d58d5e448a481eb7b72?utm_campaign=1079&utm_source=git) |
 | 🏫 | Advanced Sterilization Products | Verification and Validation Intern | Everett, WA, United States | 2026-12-31 | 2026-12-31 | [apply](https://jobright.ai/jobs/info/6b1a353347779124769ae556?utm_campaign=1079&utm_source=git) |
+| 🏫 | North Carolina Department of Agriculture and Consumer Services | Data Analyst Intern | Seattle, WA, United States | 2026-12-31 | 2027-01-01 | [apply](https://jobright.ai/jobs/info/6b36e6b8d5e448a481eb946a?utm_campaign=1066&utm_source=git) |
 | 🏫 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | 2026-12-30 | 2026-12-31 | [apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
 | 🏫 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | 2026-12-30 | 2026-12-31 | [apply](https://go.vansh.nyc/2dp) |
 | 🏫 | Brooks Running | Run Research Data Science Intern | Seattle, WA | 2026-12-30 | 2026-12-31 | [apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
@@ -833,6 +835,7 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | T-Mobile | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, WA | 2026-12-24 | 2026-12-24 | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137?utm_source=aprameyak) |
 | 🏫 | Viavi Solutions | Software Engineering Co-op | Bothell, WA | 2026-12-23 | 2026-12-25 | [apply](https://go.vansh.nyc/29B) |
 | 🏫 | Tata Consultancy Services | Generative AI & Machine Learning Intern | Seattle, WA | 2026-12-22 | 2026-12-23 | [apply](https://trueinterview.io/jobs/tata-consultancy-services-generative-ai-and-machine-learning-intern-6f01d130c1c9) |
+| 🏫 | City of Seattle | Data Analyst Intern | Seattle, WA | 2026-12-22 | 2027-01-01 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0) |
 | 🏫 | Crane Co. | Operations Analyst Intern | Lynnwood, WA | 2026-12-22 | 2026-12-23 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
 | 🏫 | T-Mobile | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, WA | 2026-12-21 | 2026-12-25 | [apply](https://trueinterview.io/jobs/t-mobile-summer-2027-product-manager-ai-consumer-services-58089570aad3) |
 | 🏫 | T-Mobile | Summer 2027 Product Manager, AI Consumer Services Internship | Bellevue, Washington |  | 2026-12-21 | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137?utm_source=zapply) |
@@ -886,13 +889,14 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-11 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | 🏫 | Microsoft | Research Intern - Quantum Error Correction | Redmond, WA | 2026-12-10 | 2026-12-10 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557132215) |
 | 🏫 | Meta | Software Engineering Intern | Bellevue, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac5387e0e027c0f3b3ad915?utm_campaign=1079&utm_source=git) |
-| 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
 | 🏫 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae277c3829a3bada1605503?utm_campaign=1079&utm_source=git) |
+| 🏫 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA, United States | 2026-12-10 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ae27697829a3bada160545f?utm_campaign=1079&utm_source=git) |
 | 🏫 | Salesforce | Summer 2027 Intern - DevOps Engineer - Security & Government | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1?utm_source=aprameyak) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship, Resource Management Team | Bellevue, WA | 2026-12-10 | 2026-12-10 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) |
 | 🏫 | Crane Aerospace & Electronics | Systems Engineering Intern | Lynnwood, WA | 2026-12-09 | 2026-12-10 | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) |
 | 🏫 | Amazon | Front-End Engineer Internship – 2027 (US) | Seattle, WA, United States | 2026-12-09 | 2026-12-09 | [apply](https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4?utm_campaign=1079&utm_source=git) |
 | 🏫 | Overland AI | Internship - Software Engineering | Seattle, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6ac54a344ac55253f5d75c3d?utm_campaign=1079&utm_source=git) |
+| 🏫 | Fluke Corporation | Verification and Validation Intern | Everett, WA, United States | 2026-12-09 | 2026-12-10 | [apply](https://jobright.ai/jobs/info/6b1a075f3323ac5e829eae8c?utm_campaign=1079&utm_source=git) |
 | 🏫 | Smartsheet Job Ads | Software Engineering Internship - Agent Engineering  | Bellevue, WA | 2026-12-09 | 2026-12-09 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) |
 | 🏫 | Crane Co. | Test Engineer Intern | Lynnwood, WA | 2026-12-09 | 2026-12-19 | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024?utm_source=aprameyak) |
 | 🏫 | Paccar | Product & Market Intelligence Intern | Renton, WA | 2026-12-08 | 2026-12-17 | [apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
