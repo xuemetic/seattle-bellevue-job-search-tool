@@ -94,6 +94,20 @@
    "title": "2027 University Graduate - Research Scientist/Engineerr",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582?utm_source=aprameyak"
   },
+  "adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591": {
+   "company": "Adobe",
+   "ct": "adobe|university graduate research scientist",
+   "entry": true,
+   "first_seen": 1798848993,
+   "intern": false,
+   "last_seen": 1798848993,
+   "loc": "Seattle, WA +3",
+   "new": true,
+   "posted": 1797552994.1270044,
+   "source": "markdown:speedyapply-ai-2027",
+   "title": "2027 University Graduate - Research Scientist",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591"
+  },
   "adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064": {
    "company": "Adobe",
    "ct": "adobe|applied and research scientist engineer intern",
@@ -3125,7 +3139,7 @@
    "entry": true,
    "first_seen": 1798756103,
    "intern": false,
-   "last_seen": 1798756103,
+   "last_seen": 1798848993.8846266,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1795040903.465566,
@@ -4869,6 +4883,20 @@
    "title": "Software Dev Engineer, Key Management Service",
    "url": "https://www.amazon.jobs/en/jobs/10635341/software-dev-engineer-key-management-service"
   },
+  "amazon.jobs/job/10635424": {
+   "company": "Amazon",
+   "ct": "amazon|software development engineer textract engineering",
+   "entry": false,
+   "first_seen": 1798848993,
+   "intern": false,
+   "last_seen": 1798848993,
+   "loc": "Bellevue, Washington, USA; US, WA, Bellevue",
+   "new": true,
+   "posted": 1798761600.0,
+   "source": "amazon:seattle-area",
+   "title": "Software Development Engineer, Textract Engineering",
+   "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering"
+  },
   "amazon.jobs/job/10635474": {
    "company": "Amazon",
    "ct": "amazon|software dev engineer key management service",
@@ -5079,13 +5107,27 @@
    "title": "Software Development Engineer, Amazon Legal Technologies",
    "url": "https://www.amazon.jobs/en/jobs/10639211/software-development-engineer-amazon-legal-technologies"
   },
+  "amazon.jobs/job/10640257": {
+   "company": "Amazon",
+   "ct": "amazon|software dev engineer ii amz10593785",
+   "entry": true,
+   "first_seen": 1798848993,
+   "intern": false,
+   "last_seen": 1798848993,
+   "loc": "Seattle, WA",
+   "new": true,
+   "posted": 1798762594.1687694,
+   "source": "markdown:speedyapply-2027",
+   "title": "Software Dev Engineer II - AMZ10593785",
+   "url": "https://www.amazon.jobs/jobs/10640257/apply"
+  },
   "amazon.jobs/job/10640394": {
    "company": "Amazon",
    "ct": "amazon|cloud hardware development engineer intern summer",
    "entry": false,
    "first_seen": 1798756103,
    "intern": true,
-   "last_seen": 1798756103,
+   "last_seen": 1798848993.8846266,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1798676903.5456069,
@@ -14046,7 +14088,7 @@
    "entry": false,
    "first_seen": 1798063165,
    "intern": false,
-   "last_seen": 1798736080.9817014,
+   "last_seen": 1798848993.8846266,
    "loc": "Seattle, WA",
    "new": true,
    "posted": null,
@@ -17630,7 +17672,7 @@
    "entry": false,
    "first_seen": 1798571417,
    "intern": false,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "WA - Seattle",
    "new": true,
    "posted": 1798570443.0,
@@ -19941,7 +19983,7 @@
    "entry": true,
    "first_seen": 1798571417,
    "intern": false,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "Redmond, WA",
    "new": true,
    "posted": 1798567818.1000383,
@@ -21120,7 +21162,7 @@
    "ct": "stoke space|software integration engineer hil",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "Kent, Washington, United States",
    "posted": 1795478400.0,
    "source": "markdown:jobright-newgrad",
@@ -21243,7 +21285,7 @@
    "entry": true,
    "first_seen": 1796481911,
    "intern": false,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "Seattle, WA, United States",
    "new": true,
    "posted": 1796428800.0,
@@ -22043,7 +22085,7 @@
    "entry": true,
    "first_seen": 1798756103,
    "intern": false,
-   "last_seen": 1798756103,
+   "last_seen": 1798848993.8846266,
    "loc": "Bellevue, WA, United States",
    "new": true,
    "posted": 1798675200.0,
@@ -22228,7 +22270,7 @@
    "ct": "amazon|software development engineer amazon leo early career",
    "entry": true,
    "first_seen": 1796005593,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "Redmond, WA, United States",
    "posted": 1795737600.0,
    "source": "markdown:jobright-newgrad",
@@ -24319,7 +24361,7 @@
    "entry": true,
    "first_seen": 1798666155,
    "intern": false,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "Redmond, WA, United States",
    "new": true,
    "posted": 1798588800.0,
@@ -38162,7 +38204,7 @@
    "entry": false,
    "first_seen": 1798571417,
    "intern": true,
-   "last_seen": 1798756103.328757,
+   "last_seen": 1798848993.8846266,
    "loc": "Seattle, WA",
    "new": true,
    "posted": 1798540892.0,
@@ -38568,7 +38610,7 @@
    "entry": false,
    "first_seen": 1796116212,
    "intern": true,
-   "last_seen": 1798666155.166845,
+   "last_seen": 1798848993.8846266,
    "loc": "Seattle, WA",
    "new": false,
    "posted": 1792660213.2180667,
@@ -41752,8 +41794,8 @@
    "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   }
  },
- "run_n": 5078,
- "saved_at": 1798829264,
+ "run_n": 5079,
+ "saved_at": 1798849030,
  "seeded": [
   "simplify:newgrad",
   "amazon:seattle-area",
@@ -42554,7 +42596,7 @@
   "jibe:DocuSign": {
    "alerted": true,
    "alerted_at": 1797610830.4630485,
-   "fail": 572,
+   "fail": 573,
    "fail_since": 1797524115.0793395,
    "sig": "a09d915f623b"
   },
@@ -42694,32 +42736,27 @@
   },
   "neogov:City of Bellevue": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1798829166.7876296,
+   "fail": 0,
    "sig": "b8a292ecb715"
   },
   "neogov:City of Seattle": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1798829166.7876296,
+   "fail": 0,
    "sig": "68c6839f62f0"
   },
   "neogov:King County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1798829166.7876296,
+   "fail": 0,
    "sig": "25fd1a05b68f"
   },
   "neogov:Snohomish County": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1798829166.7876296,
+   "fail": 0,
    "sig": "aabeba502151"
   },
   "neogov:WA State": {
    "alerted": false,
-   "fail": 1,
-   "fail_since": 1798829166.7876296,
+   "fail": 0,
    "sig": "8e18d8a60a36"
   },
   "oracle:JPMorgan Chase": {
