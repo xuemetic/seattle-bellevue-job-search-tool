@@ -1,6 +1,6 @@
 # Open matching jobs
 
-_1065 full-time roles and 583 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
+_1065 full-time roles and 585 internships. 🎓 = looks entry-level / new-grad. Newest first within each group._
 
 ## Full-time
 
@@ -15,10 +15,10 @@ _1065 full-time roles and 583 internships. 🎓 = looks entry-level / new-grad. 
 | 🎓 | SpaceX | Design Verification Engineer (Silicon Engineering) | Redmond, WA | 2026-12-29 | 2026-12-29 | [apply](https://boards.greenhouse.io/spacex/jobs/8996194002?gh_jid=8996194002&utm_source=zapply) |
 | 🎓 | ByteDance | Research Scientist Graduate (Multi-modal Agentic Databases) - 2027 Start (PhD) | Seattle, WA | 2026-12-29 | 2026-12-30 | [apply](https://trueinterview.io/jobs/bytedance-research-scientist-graduate-multi-modal-agentic-databases-9e40154eabba) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-29 | 2026-12-29 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557073452) |
+| 🎓 | Goldman Sachs | Engineering - Cloud Security - Security Architecture & Platform Engineering - Associate - Seattle | Seattle, WA, United States | 2026-12-29 | 2026-12-30 | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635?utm_source=zapply) |
 | 🎓 | PEMCO | Software Engineer | Seattle, WA, United States | 2026-12-29 | 2026-12-30 | [apply](https://jobright.ai/jobs/info/6a805c0a927c79391ad103ac?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA | 2026-12-28 | 2026-12-28 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557159027) |
 | 🎓 | ByteDance | Machine Learning Engineer Graduate (AML-Engine-Orchestration) - 2027 Start | Seattle, WA | 2026-12-28 | 2026-12-28 | [apply](https://trueinterview.io/jobs/bytedance-machine-learning-engineer-graduate-aml-engine-c717031ee9e7) |
-| 🎓 | Microsoft | Software Engineer | Redmond, WA, United States | 2026-12-28 | 2027-01-01 | [apply](https://jobright.ai/jobs/info/6b37971e2b2a00ec06fcf77b?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | ByteDance | Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start | Seattle, WA | 2026-12-27 | 2026-12-27 | [apply](https://trueinterview.io/jobs/bytedance-machine-learning-engineer-graduate-e-commerce-risk-33fe2a3fb1d6) |
 | 🎓 | Microsoft | Software Engineer | Redmond, WA, United States | 2026-12-27 | 2026-12-31 | [apply](https://jobright.ai/jobs/info/6b35f13f54de026ba79fd592?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 🎓 | Terex | 2027 Engineering Leadership Development Program | Redmond, WA; Bothell, WA | 2026-12-27 | 2026-12-27 | [apply](https://terex.wd1.myworkdayjobs.com/en-US/terexcareers/job/US-WA-Redmond/XMLNAME-2027-Engineering-Leadership-Development-Program_REQ-13729-1?utm_source=aprameyak) |
@@ -814,6 +814,8 @@ _Most want students returning to school; check each posting's eligibility (gradu
 | | Company | Title | Location | Posted | First seen (UTC) | Link |
 |---|---|---|---|---|---|---|
 | 🏫 | City of Seattle | Data Analyst Intern | Seattle, WA |  | 2027-01-01 | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5589660/data-analyst-intern) |
+| 🏫 | Seattle Public Utilities | Data Analyst Intern | Seattle, WA | 2027-01-01 | 2027-01-02 | [apply](https://trueinterview.io/jobs/seattle-public-utilities-data-analyst-intern-4c13eb48d52f) |
+| 🏫 | North Carolina Department of Agriculture and Consumer Services | Data Analyst Intern | Seattle, WA | 2027-01-01 | 2027-01-02 | [apply](https://trueinterview.io/jobs/north-carolina-department-of-agriculture-and-consumer-services-data-3681963186ac) |
 | 🏫 | Amazon | Security Engineer Internship – 2027 (US) | Seattle, WA | 2026-12-31 | 2026-12-31 | [apply](https://trueinterview.io/jobs/amazon-security-engineer-internship-2027-us-387cc1736a3f) |
 | 🏫 | Microsoft | Research Intern - Large Language Model Foundations | Redmond, WA | 2026-12-31 | 2026-12-31 | [apply](https://apply.careers.microsoft.com/careers/job/1970393557168603) |
 | 🏫 | Amazon | Cloud Hardware Development Engineer intern, Summer 2027 | Seattle, WA | 2026-12-31 | 2026-12-31 | [apply](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027?utm_source=zapply) |
